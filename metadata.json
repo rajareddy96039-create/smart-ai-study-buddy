@@ -1,0 +1,6 @@
+{
+  "name": "Smart Study AI",
+  "description": "An AI-powered study assistant that transforms study notes, PDFs, and text files into clear summaries, interactive quizzes, and flip flashcards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
